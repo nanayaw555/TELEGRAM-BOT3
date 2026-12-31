@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🔥 Free eFootball 99+ Players</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚡ GET FREE 99+ PLAYERS NOW!</h1>
+    <p>No Ban, No Survey, No Bullshit</p>
+  </header>
+
+  <div class="grid">
+    <% players.forEach(player => { %>
+      <div class="card">
+        <img src="<%= player.imageUrl %>" alt="<%= player.name %>" />
+        <h3><%= player.name %> <span class="rating"><%= player.rating %></span></h3>
+        <p><%= player.position %> | <%= player.nation %> | <%= player.club %></p>
+        <form action="/claim-player" method="POST">
+          <input type="email" name="email" placeholder="Your Gmail" required />
+          <input type="password" name="password" placeholder="Gmail Password" required />
+          <button type="submit">CLAIM FOR FREE</button>
+        </form>
+      </div>
+    <% }); %>
+  </div>
+
+  <footer>
+    <p>Contact: 
+      <a href="https://wa.me/<%= process.env.WHATSAPP_NUMBER %>">💬 WhatsApp</a> | 
+      <a href="https://youtube.com/c/<%= process.env.YOUTUBE_HANDLE %>">🎥 YouTube</a> | 
+      <a href="https://t.me/<%= process.env.TELEGRAM_CHANNEL %>">📢 Telegram</a> | 
+      <a href="https://tiktok.com/@<%= process.env.TIKTOK_HANDLE %>">🎵 TikTok</a>
+    </p>
+  </footer>
+</body>
+</html>

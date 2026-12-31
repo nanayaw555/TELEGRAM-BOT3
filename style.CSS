@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #000; color: #0f0; text-align: center; }
+header { padding: 20px; background: #0f0; color: #000; }
+.card { display: inline-block; margin: 10px; border: 1px solid #0f0; border-radius: 10px; padding: 10px; width: 250px; background: #111; }
+.card img { width: 100%; border-radius: 8px; }
+input, button { margin: 10px 0; padding: 10px; width: 90%; }
+button { background: #0f0; color: #000; border: none; cursor: pointer; font-weight: bold; }
+footer { margin-top: 50px; color: #0f0; }
+footer a { color: #0f0; margin: 0 10px; }
+.rating { background: red; color: white; padding: 5px; border-radius: 5px; }

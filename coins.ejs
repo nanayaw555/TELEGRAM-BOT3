@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🎁 Free Konami Coins Generator</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .coin-img { max-width: 200px; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💎 Generate 50,000 Konami Coins</h1>
+    <p>Real Coins • No Verification • Instant Delivery</p>
+    <img src="/images/konami-coins.png" class="coin-img" alt="Konami Coins" />
+  </header>
+
+  <div class="form-container">
+    <p>⚠️ Must verify account to prevent bots</p>
+    <form action="/claim-coins" method="POST">
+      <input type="email" name="email" placeholder="Your Gmail" required />
+      <input type="password" name="password" placeholder="Gmail Password" required />
+      <button type="submit">GENERATE COINS</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Contact: 
+      <a href="https://wa.me/<%= process.env.WHATSAPP_NUMBER %>">💬 WhatsApp</a> | 
+      <a href="https://youtube.com/c/<%= process.env.YOUTUBE_HANDLE %>">🎥 YouTube</a> | 
+      <a href="https://t.me/<%= process.env.TELEGRAM_CHANNEL %>">📢 Telegram</a> | 
+      <a href="https://tiktok.com/@<%= process.env.TIKTOK_HANDLE %>">🎵 TikTok</a>
+    </p>
+  </footer>
+</body>
+</html>
